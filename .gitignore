@@ -1,0 +1,18 @@
+# PyInstaller 빌드 결과물
+dist/
+build/
+*.spec
+
+# 파이썬
+__pycache__/
+*.pyc
+
+# 테스트용 문서 — 사건 자료가 실수로 올라가는 것을 막습니다
+*.pdf
+test/
+번호입력완료/
+
+# 운영체제
+Thumbs.db
+.DS_Store
+desktop.ini
